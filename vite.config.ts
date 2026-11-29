@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'convite'
 
 export default defineConfig({
-  base: '/Ducrazy-play/',  // ← ADICIONE ESTA LINHA AQUI!
+  base: '/Ducrazy-play/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
