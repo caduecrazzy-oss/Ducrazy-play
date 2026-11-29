@@ -42,10 +42,10 @@
 }
 
 :root {
-  color-scheme: light;
+  color-scheme: dark;
   --radius: 0.5rem;
-  --background: oklch(0.975 0.004 250);
-  --foreground: oklch(0.25 0.018 250);
+  --background: #0a0a12;
+  --foreground: #f4f4ff;
   --card: oklch(1 0 0);
   --card-foreground: var(--foreground);
   --popover: var(--card);
